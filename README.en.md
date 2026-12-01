@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-8A2BE2)](https://claude.com/claude-code)
-[![GitHub stars](https://img.shields.io/github/stars/aijob888/aijob-ai-boss-assistant?style=social)](https://github.com/aijob888/aijob-ai-boss-assistant/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/AIJobpublic/aijob-ai-boss-assistant?style=social)](https://github.com/AIJobpublic/aijob-ai-boss-assistant/stargazers)
 
 > [繁體中文版 README](README.md)
 
@@ -31,7 +31,7 @@ Most "AI assistant prompts" online are just a system prompt — the tone changes
 ## Install
 
 ```bash
-git clone https://github.com/aijob888/aijob-ai-boss-assistant.git
+git clone https://github.com/AIJobpublic/aijob-ai-boss-assistant.git
 ln -s "$PWD/aijob-ai-boss-assistant" ~/.claude/skills/aijob-ai-boss-assistant
 ```
 
